@@ -1,0 +1,43 @@
+{
+  "files": {
+    "main.css": "/blogPage/static/css/main.cdeb7f38.css",
+    "main.js": "/blogPage/static/js/main.5fe8f7ae.js",
+    "static/js/453.0fef8a8f.chunk.js": "/blogPage/static/js/453.0fef8a8f.chunk.js",
+    "static/media/winterSoup.jpg": "/blogPage/static/media/winterSoup.c87189b57f5daa2c92a6.jpg",
+    "static/media/ThePhilippines-IslandHoppingItinerary.jpg": "/blogPage/static/media/ThePhilippines-IslandHoppingItinerary.68d127a0527bac8cca55.jpg",
+    "static/media/RoadTripUSA-11-Cross-Country-Road-Trip-Routes.png": "/blogPage/static/media/RoadTripUSA-11-Cross-Country-Road-Trip-Routes.aaaf60c746b742e12dd3.png",
+    "static/media/Kenya-1-1200x675.jpg": "/blogPage/static/media/Kenya-1-1200x675.9dcbf4be8e24b319806a.jpg",
+    "static/media/swissAlps.jpg": "/blogPage/static/media/swissAlps.5ba34b2dcbebb4b87864.jpg",
+    "static/media/inca-trail-trek-16-768x512.jpg": "/blogPage/static/media/inca-trail-trek-16-768x512.960623f0d63d23164d9b.jpg",
+    "static/media/Summer-Salad_LowRes-005-730x1095.jpg": "/blogPage/static/media/Summer-Salad_LowRes-005-730x1095.25dafa9c7fce3a29355b.jpg",
+    "static/media/Homemade-Pizza-Recipe-1-Hour-or-Overnight-20.jpg": "/blogPage/static/media/Homemade-Pizza-Recipe-1-Hour-or-Overnight-20.710ff5ee363487150d63.jpg",
+    "static/media/Southeast-Asian-Street-Food-Make-at-Home_00-FeatImg-768x512.jpg": "/blogPage/static/media/Southeast-Asian-Street-Food-Make-at-Home_00-FeatImg-768x512.37fd9d181994546e7be7.jpg",
+    "static/media/healthySmoothie.jpg": "/blogPage/static/media/healthySmoothie.9aa55ca169aaae2b3f15.jpg",
+    "static/media/tokyoGettyImages-1031467664.webp": "/blogPage/static/media/tokyoGettyImages-1031467664.574bdd8e1b03a2a4826b.webp",
+    "static/media/bestPastaRecipes.jpeg": "/blogPage/static/media/bestPastaRecipes.8b20bee2c5f25961d590.jpeg",
+    "static/media/vegan.jpeg": "/blogPage/static/media/vegan.8c4962404e78ad89b6b9.jpeg",
+    "static/media/10-Best-Holiday-Dessert-Recipes-for-a-Holiday-Open-House-Thumbnail-768x768.jpeg": "/blogPage/static/media/10-Best-Holiday-Dessert-Recipes-for-a-Holiday-Open-House-Thumbnail-768x768.92e3cd384881f817f660.jpeg",
+    "static/media/BackpackingThailand.jpg": "/blogPage/static/media/BackpackingThailand.bfd853bc0394b7c68367.jpg",
+    "static/media/greece.jpeg": "/blogPage/static/media/greece.b9259e0b13625acecf3d.jpeg",
+    "static/media/images (8).jpeg": "/blogPage/static/media/images (8).bc4ba3268a7d2bc71b13.jpeg",
+    "static/media/reactVSvue.png": "/blogPage/static/media/reactVSvue.b8251d3f17355268d5d2.png",
+    "static/media/images (9).jpeg": "/blogPage/static/media/images (9).63e498cc963a106c11a8.jpeg",
+    "static/media/nextJS.jpeg": "/blogPage/static/media/nextJS.c4a0489e987ddbe9b561.jpeg",
+    "static/media/images (1).png": "/blogPage/static/media/images (1).0057b583db5c79ffdccc.png",
+    "static/media/homemadeBread.jpeg": "/blogPage/static/media/homemadeBread.bd7e6db0219be9cf5efc.jpeg",
+    "static/media/cssGrid.jpeg": "/blogPage/static/media/cssGrid.1229136bbac5e1aec8f1.jpeg",
+    "static/media/flexbox.jpeg": "/blogPage/static/media/flexbox.d900ba5c8d528749b59e.jpeg",
+    "static/media/images (7).jpeg": "/blogPage/static/media/images (7).b5a48fc441794e54bed3.jpeg",
+    "static/media/exploringJS.jpeg": "/blogPage/static/media/exploringJS.e7c26e5288763c33defe.jpeg",
+    "static/media/typescript.png": "/blogPage/static/media/typescript.f00022dab32a66e13c66.png",
+    "static/media/images (2).png": "/blogPage/static/media/images (2).a3532e6c785dfd618d66.png",
+    "index.html": "/blogPage/index.html",
+    "main.cdeb7f38.css.map": "/blogPage/static/css/main.cdeb7f38.css.map",
+    "main.5fe8f7ae.js.map": "/blogPage/static/js/main.5fe8f7ae.js.map",
+    "453.0fef8a8f.chunk.js.map": "/blogPage/static/js/453.0fef8a8f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cdeb7f38.css",
+    "static/js/main.5fe8f7ae.js"
+  ]
+}
